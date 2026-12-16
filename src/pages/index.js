@@ -488,42 +488,40 @@ export default class IndexPage extends React.Component {
               <hr className="divider my-4"/>
 
               <div className="row lang-row justify-content-center">
-                <div className="col-lg-2 col-md-6 text-center lang-col">
+                <div className="col-lg-2 col-md-4 col-6 text-center mb-4">
                   <div className="mt-6">
                     <i className="fab fa-react fa-3x mb-3"></i>
                     <p className="text-muted mb-0">React</p>
                   </div>
                 </div>
-                <div className="col-lg-2 col-md-6 text-center lang-col">
+                <div className="col-lg-2 col-md-4 col-6 text-center mb-4">
                   <div className="mt-6">
                     <i className="fab fa-google fa-3x mb-3"></i>
                     <p className="text-muted mb-0">Google Cloud: Pub/Sub</p>
                   </div>
                 </div>
-                <div className="col-lg-2 col-md-6 text-center lang-col">
+                <div className="col-lg-2 col-md-4 col-6 text-center mb-4">
+                  <div className="mt-6">
+                    <i className="fa fa-chart-line fa-3x mb-3"></i>
+                    <p className="text-muted mb-0">Grafana</p>
+                  </div>
+                </div>
+                <div className="col-lg-2 col-md-4 col-6 text-center mb-4">
+                  <div className="mt-6">
+                    <i className="fa fa-file-alt fa-3x mb-3"></i>
+                    <p className="text-muted mb-0">OpenAPI / Swagger, technical documentation</p>
+                  </div>
+                </div>
+                <div className="col-lg-2 col-md-4 col-6 text-center mb-4">
                   <div className="mt-6">
                     <i className="fa fa-users fa-3x mb-3"></i>
                     <p className="text-muted mb-0">Mentoring, code review</p>
                   </div>
                 </div>
-              </div>
-              <div className="row lang-row justify-content-center">
-                <div className="col-lg-2 col-md-6 text-center lang-col">
+                <div className="col-lg-2 col-md-4 col-6 text-center mb-4">
                   <div className="mt-6">
                     <i className="fa fa-tasks fa-3x mb-3"></i>
                     <p className="text-muted mb-0">Agile / Scrum, Jira</p>
-                  </div>
-                </div>
-                <div className="col-lg-2 col-md-6 text-center lang-col">
-                  <div className="mt-6">
-                    <i className="fa fa-bug fa-3x mb-3"></i>
-                    <p className="text-muted mb-0">Debugging, production incidents</p>
-                  </div>
-                </div>
-                <div className="col-lg-2 col-md-6 text-center lang-col">
-                  <div className="mt-6">
-                    <i className="fa fa-file-alt fa-3x mb-3"></i>
-                    <p className="text-muted mb-0">Technical documentation, OpenAPI / Swagger</p>
                   </div>
                 </div>
               </div>
