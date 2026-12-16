@@ -342,11 +342,11 @@ export default class IndexPage extends React.Component {
             <div className="container">
               <h2 className="text-center mt-0">MY TECH STACK</h2>
               <hr className="divider my-4"/>
-              <div className="row">
+              <div className="row justify-content-center">
                 <div className="col-lg-3 col-md-6 text-center">
                   <div className="mt-5">
                     <i className="fab fa-php fa-4x text-primary mb-4"></i>
-                    <p className="text-muted mb-0">PHP 8.4, Composer, PHPUnit, PHPStan, Psalm</p>
+                    <p className="text-muted mb-0">PHP 8.4, Yii2, Zend Framework, Composer</p>
                   </div>
                 </div>
                 <div className="col-lg-3 col-md-6 text-center">
@@ -359,6 +359,12 @@ export default class IndexPage extends React.Component {
                   <div className="mt-5">
                     <i className="fab fa-symfony fa-4x text-primary mb-4"></i>
                     <p className="text-muted mb-0">Symfony 3 - 7, Doctrine</p>
+                  </div>
+                </div>
+                <div className="col-lg-3 col-md-6 text-center">
+                  <div className="mt-5">
+                    <i className="fa fa-vial fa-4x text-primary mb-4"></i>
+                    <p className="text-muted mb-0">PHPUnit, PHPStan, Psalm</p>
                   </div>
                 </div>
                 <div className="col-lg-3 col-md-6 text-center">
@@ -376,25 +382,49 @@ export default class IndexPage extends React.Component {
                 <div className="col-lg-3 col-md-6 text-center">
                   <div className="mt-5">
                     <i className="fa fa-exchange-alt fa-4x text-primary mb-4"></i>
-                    <p className="text-muted mb-0">RabbitMQ, AWS SQS, Google Cloud Pub/Sub, gRPC, webhooks</p>
+                    <p className="text-muted mb-0">RabbitMQ, gRPC, webhooks</p>
                   </div>
                 </div>
                 <div className="col-lg-3 col-md-6 text-center">
                   <div className="mt-5">
                     <i className="fab fa-aws fa-4x text-primary mb-4"></i>
-                    <p className="text-muted mb-0">AWS, Google Cloud</p>
+                    <p className="text-muted mb-0">AWS: SQS, S3, ECS, CloudWatch</p>
+                  </div>
+                </div>
+                <div className="col-lg-3 col-md-6 text-center">
+                  <div className="mt-5">
+                    <i className="fab fa-google fa-4x text-primary mb-4"></i>
+                    <p className="text-muted mb-0">Google Cloud: Pub/Sub</p>
                   </div>
                 </div>
                 <div className="col-lg-3 col-md-6 text-center">
                   <div className="mt-5">
                     <i className="fab fa-docker fa-4x text-primary mb-4"></i>
-                    <p className="text-muted mb-0">Docker, Kubernetes, CI/CD (GitHub Actions, GitLab CI)</p>
+                    <p className="text-muted mb-0">Docker, Kubernetes</p>
+                  </div>
+                </div>
+                <div className="col-lg-3 col-md-6 text-center">
+                  <div className="mt-5">
+                    <i className="fa fa-infinity fa-4x text-primary mb-4"></i>
+                    <p className="text-muted mb-0">CI/CD: GitHub Actions, GitLab CI</p>
                   </div>
                 </div>
                 <div className="col-lg-3 col-md-6 text-center">
                   <div className="mt-5">
                     <i className="fab fa-vuejs fa-4x text-primary mb-4"></i>
-                    <p className="text-muted mb-0">Vue.js, React, JavaScript, HTML5, CSS</p>
+                    <p className="text-muted mb-0">Vue.js</p>
+                  </div>
+                </div>
+                <div className="col-lg-3 col-md-6 text-center">
+                  <div className="mt-5">
+                    <i className="fab fa-react fa-4x text-primary mb-4"></i>
+                    <p className="text-muted mb-0">React</p>
+                  </div>
+                </div>
+                <div className="col-lg-3 col-md-6 text-center">
+                  <div className="mt-5">
+                    <i className="fab fa-js-square fa-4x text-primary mb-4"></i>
+                    <p className="text-muted mb-0">JavaScript, HTML5, CSS</p>
                   </div>
                 </div>
                 <div className="col-lg-3 col-md-6 text-center">
@@ -406,13 +436,19 @@ export default class IndexPage extends React.Component {
                 <div className="col-lg-3 col-md-6 text-center">
                   <div className="mt-5">
                     <i className="fa fa-plug fa-4x text-primary mb-4"></i>
-                    <p className="text-muted mb-0">ZUS, GUS API, Stripe, PayU, Iterable, LaunchDarkly</p>
+                    <p className="text-muted mb-0">Integrations: ZUS, GUS API, Stripe, PayU, Iterable, LaunchDarkly</p>
+                  </div>
+                </div>
+                <div className="col-lg-3 col-md-6 text-center">
+                  <div className="mt-5">
+                    <i className="fa fa-code fa-4x text-primary mb-4"></i>
+                    <p className="text-muted mb-0">Go</p>
                   </div>
                 </div>
                 <div className="col-lg-3 col-md-6 text-center">
                   <div className="mt-5">
                     <i className="fab fa-java fa-4x text-primary mb-4"></i>
-                    <p className="text-muted mb-0">Go, Java (Spring), Yii2, Zend</p>
+                    <p className="text-muted mb-0">Java (Spring)</p>
                   </div>
                 </div>
               </div>
@@ -485,8 +521,8 @@ export default class IndexPage extends React.Component {
 
                 <div className="col-lg-2 col-md-6 text-center lang-col">
                   <div className="mt-6">
-                    <i className="fas fa-camera fa-3x mb-3"></i>
-                    <p className="text-muted mb-0">Photography</p>
+                    <i className="fa fa-bug fa-3x mb-3"></i>
+                    <p className="text-muted mb-0">Debugging, production incidents</p>
                   </div>
                 </div>
                 <div className="col-lg-2 col-md-6 text-center lang-col">
