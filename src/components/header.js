@@ -53,7 +53,7 @@ export default class Header extends React.Component {
                 <hr className="divider my-4"/>
               </div>
               <div className="col-lg-8 align-self-baseline">
-                <h3 className="text-white-75 font-weight-light mb-5 text-uppercase">Full-stack web developer</h3>
+                <h3 className="text-white-75 font-weight-light mb-5 text-uppercase">Senior Backend Developer (PHP)</h3>
 
                 <a className="btn btn-primary btn-xl js-scroll-trigger" href="#about" onClick={Scroller.handleAnchorScroll}>About Me</a>
               </div>
