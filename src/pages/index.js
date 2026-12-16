@@ -491,8 +491,8 @@ export default class IndexPage extends React.Component {
                 </div>
                 <div className="col-lg-2 col-md-6 text-center lang-col">
                   <div className="mt-6">
-                    <i className="fa fa-handshake fa-3x mb-3"></i>
-                    <p className="text-muted mb-0">Requirements with business stakeholders</p>
+                    <i className="fa fa-file-alt fa-3x mb-3"></i>
+                    <p className="text-muted mb-0">Technical documentation, OpenAPI / Swagger</p>
                   </div>
                 </div>
 
