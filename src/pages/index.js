@@ -53,7 +53,7 @@ export default class IndexPage extends React.Component {
                     building microservices and integrations for products in Poland, Germany and the UK.
                     <br/>
                     I work with DDD, event-driven systems, government and payment integrations (Stripe, PayU) and AI-assisted development.
-                    I led an integration with <a className="special-link" href="https://www.zus.pl/" target="_blank" rel="noreferrer">ZUS</a> (Polish Social Insurance) that is listed among its trusted integrations.
+                    I led an integration with <a className="special-link" href="https://bip.zus.pl/inne/wymagania-dla-oprogramowania-interfejsowego/dokumenty-ubezpieczeniowe" target="_blank" rel="noreferrer">ZUS</a> (Polish Social Insurance) that is listed among its trusted integrations.
                     I'm also comfortable on the frontend with Vue.js and React.
                     <br/>
                     My career began in Vinnytsia, Ukraine, with a web application for Donetsk National University, and since 2018 I've been working from Warsaw, Poland.
@@ -123,7 +123,7 @@ export default class IndexPage extends React.Component {
                     <div className="text-muted mb-0">
                       <p className="mb-2"><a href="https://puzzletax.pl/" target="_blank" rel="noreferrer">PuzzleTax</a> is a platform of 11 microservices that lets accounting firms and their clients handle bookkeeping and HR in one place. Built in a team of 5 developers with DDD, a choreography-based saga and asynchronous processing via message queues.</p>
                       <ul className="pl-3">
-                        <li>Owned the <a href="https://www.zus.pl/" target="_blank" rel="noreferrer">ZUS</a> integration end to end, from design to production: all social insurance declarations (DRA, RSA and others) are submitted automatically with no manual filing; PuzzleTax is listed among ZUS trusted integrations.</li>
+                        <li>Owned the <a href="https://bip.zus.pl/inne/wymagania-dla-oprogramowania-interfejsowego/dokumenty-ubezpieczeniowe" target="_blank" rel="noreferrer">ZUS</a> integration end to end, from design to production: all social insurance declarations (DRA, RSA and others) are submitted automatically with no manual filing; PuzzleTax is listed among ZUS trusted integrations.</li>
                         <li>Worked on the API gateway between the frontend and backend services, and on the bookkeeping, staff management and PDF generation services.</li>
                         <li>Moved search from database queries to Elasticsearch, cutting query time from a couple of minutes to a few milliseconds over ~1M records.</li>
                         <li>Integrated external REST APIs: <a href="https://api.stat.gov.pl/" target="_blank" rel="noreferrer">GUS</a> company registry, Open Banking and postal code API.</li>
@@ -186,7 +186,7 @@ export default class IndexPage extends React.Component {
                 <div className="col-lg-4 col-md-6 text-right">
                   <div className="mt-5">
                     <h3 className="h4 mb-2">Jan 2018 - Dec 2022</h3>
-                    <p className="mb-2 text-muted">Warsaw, Poland</p>
+                    <p className="mb-2 text-muted">Warsaw, Poland (hybrid)</p>
                   </div>
                 </div>
               </div>
@@ -206,7 +206,7 @@ export default class IndexPage extends React.Component {
                 <div className="col-lg-4 col-md-6 text-right">
                   <div className="mt-5">
                     <h3 className="h4 mb-2">Jul 2017 - Dec 2017</h3>
-                    <p className="mb-2 text-muted">Vinnytsia, Ukraine</p>
+                    <p className="mb-2 text-muted">Vinnytsia, Ukraine (hybrid)</p>
                   </div>
                 </div>
               </div>
@@ -509,7 +509,7 @@ export default class IndexPage extends React.Component {
                 <div className="col-lg-2 col-md-6 text-center lang-col">
                   <div className="mt-6">
                     <i className="fa fa-file-alt fa-3x mb-3"></i>
-                    <p className="text-muted mb-0">OpenAPI / Swagger, technical documentation</p>
+                    <p className="text-muted mb-0">Technical docs, OpenAPI / Swagger</p>
                   </div>
                 </div>
                 <div className="col-lg-2 col-md-6 text-center lang-col">

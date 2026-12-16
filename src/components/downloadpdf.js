@@ -10,7 +10,11 @@ const Download = () => {
       }
     }
   `)
-  const link = "/gatsby-cv" + data.file.publicURL;
+  // With --prefix-paths Gatsby already adds the /gatsby-cv prefix to publicURL;
+  // in `gatsby develop` it does not. Add it only when it is missing.
+  const prefix = "/gatsby-cv";
+  const url = data.file.publicURL;
+  const link = url.startsWith(prefix + "/") ? url : prefix + url;
     return <a className="btn btn-primary btn-xl" href={link} target="_blank">Download My CV</a>
 }
 
