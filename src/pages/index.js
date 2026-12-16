@@ -405,6 +405,18 @@ export default class IndexPage extends React.Component {
                 </div>
                 <div className="col-lg-3 col-md-6 text-center">
                   <div className="mt-5">
+                    <i className="fa fa-code fa-4x text-primary mb-4"></i>
+                    <p className="text-muted mb-0">Go</p>
+                  </div>
+                </div>
+                <div className="col-lg-3 col-md-6 text-center">
+                  <div className="mt-5">
+                    <i className="fab fa-java fa-4x text-primary mb-4"></i>
+                    <p className="text-muted mb-0">Java (Spring)</p>
+                  </div>
+                </div>
+                <div className="col-lg-3 col-md-6 text-center">
+                  <div className="mt-5">
                     <i className="fa fa-robot fa-4x text-primary mb-4"></i>
                     <p className="text-muted mb-0">AI-assisted development: Claude, Codex, Cursor</p>
                   </div>
@@ -413,6 +425,18 @@ export default class IndexPage extends React.Component {
                   <div className="mt-5">
                     <i className="fa fa-plug fa-4x text-primary mb-4"></i>
                     <p className="text-muted mb-0">Integrations: ZUS, GUS API, Stripe, PayU, Iterable, LaunchDarkly</p>
+                  </div>
+                </div>
+                <div className="col-lg-3 col-md-6 text-center">
+                  <div className="mt-5">
+                    <i className="fab fa-github fa-4x text-primary mb-4"></i>
+                    <p className="text-muted mb-0">GitHub, GitLab</p>
+                  </div>
+                </div>
+                <div className="col-lg-3 col-md-6 text-center">
+                  <div className="mt-5">
+                    <i className="fa fa-sync-alt fa-4x text-primary mb-4"></i>
+                    <p className="text-muted mb-0">CI/CD: GitHub Actions, GitLab CI</p>
                   </div>
                 </div>
               </div>
@@ -463,7 +487,7 @@ export default class IndexPage extends React.Component {
               <p className="text-muted mb-0">Other skills</p>
               <hr className="divider my-4"/>
 
-              <div className="row lang-row">
+              <div className="row lang-row justify-content-center">
                 <div className="col-lg-2 col-md-6 text-center lang-col">
                   <div className="mt-6">
                     <i className="fab fa-react fa-3x mb-3"></i>
@@ -478,36 +502,12 @@ export default class IndexPage extends React.Component {
                 </div>
                 <div className="col-lg-2 col-md-6 text-center lang-col">
                   <div className="mt-6">
-                    <i className="fa fa-infinity fa-3x mb-3"></i>
-                    <p className="text-muted mb-0">CI/CD: GitHub Actions, GitLab CI</p>
-                  </div>
-                </div>
-                <div className="col-lg-2 col-md-6 text-center lang-col">
-                  <div className="mt-6">
-                    <i className="fa fa-code fa-3x mb-3"></i>
-                    <p className="text-muted mb-0">Go</p>
-                  </div>
-                </div>
-                <div className="col-lg-2 col-md-6 text-center lang-col">
-                  <div className="mt-6">
-                    <i className="fab fa-java fa-3x mb-3"></i>
-                    <p className="text-muted mb-0">Java (Spring)</p>
-                  </div>
-                </div>
-              </div>
-              <div className="row lang-row">
-                <div className="col-lg-2 col-md-6 text-center lang-col">
-                  <div className="mt-6">
-                    <i className="fab fa-github fa-3x mb-3"></i>
-                    <p className="text-muted mb-0">GitHub, GitLab</p>
-                  </div>
-                </div>
-                <div className="col-lg-2 col-md-6 text-center lang-col">
-                  <div className="mt-6">
                     <i className="fa fa-users fa-3x mb-3"></i>
                     <p className="text-muted mb-0">Mentoring, code review</p>
                   </div>
                 </div>
+              </div>
+              <div className="row lang-row justify-content-center">
                 <div className="col-lg-2 col-md-6 text-center lang-col">
                   <div className="mt-6">
                     <i className="fa fa-tasks fa-3x mb-3"></i>
