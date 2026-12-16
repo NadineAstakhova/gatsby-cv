@@ -168,7 +168,7 @@ export default class IndexPage extends React.Component {
               <div className="row">
                 <div className="col-lg-8 col-md-6 text-left">
                   <div className="mt-5">
-                    <h3 className="h4 mb-3">RockITworks</h3>
+                    <h3 className="h4 mb-3">Rockitworks</h3>
                     <p className="h5 mb-2">Software Developer</p>
                     <div className="text-muted mb-0">
                       <ul className="pl-3">
@@ -491,8 +491,8 @@ export default class IndexPage extends React.Component {
                 </div>
                 <div className="col-lg-2 col-md-6 text-center lang-col">
                   <div className="mt-6">
-                    <i className="far fa-file-image fa-3x mb-3"></i>
-                    <p className="text-muted mb-0">Adobe Photoshop</p>
+                    <i className="fa fa-handshake fa-3x mb-3"></i>
+                    <p className="text-muted mb-0">Requirements with business stakeholders</p>
                   </div>
                 </div>
 
