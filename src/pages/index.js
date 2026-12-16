@@ -342,11 +342,11 @@ export default class IndexPage extends React.Component {
             <div className="container">
               <h2 className="text-center mt-0">MY TECH STACK</h2>
               <hr className="divider my-4"/>
-              <div className="row justify-content-center">
+              <div className="row">
                 <div className="col-lg-3 col-md-6 text-center">
                   <div className="mt-5">
                     <i className="fab fa-php fa-4x text-primary mb-4"></i>
-                    <p className="text-muted mb-0">PHP 8.4, Yii2, Zend Framework, Composer</p>
+                    <p className="text-muted mb-0">PHP 8.4, Yii2, Zend Framework, Composer, PHPUnit</p>
                   </div>
                 </div>
                 <div className="col-lg-3 col-md-6 text-center">
@@ -359,12 +359,6 @@ export default class IndexPage extends React.Component {
                   <div className="mt-5">
                     <i className="fab fa-symfony fa-4x text-primary mb-4"></i>
                     <p className="text-muted mb-0">Symfony 3 - 7, Doctrine</p>
-                  </div>
-                </div>
-                <div className="col-lg-3 col-md-6 text-center">
-                  <div className="mt-5">
-                    <i className="fa fa-vial fa-4x text-primary mb-4"></i>
-                    <p className="text-muted mb-0">PHPUnit, PHPStan, Psalm</p>
                   </div>
                 </div>
                 <div className="col-lg-3 col-md-6 text-center">
@@ -393,32 +387,14 @@ export default class IndexPage extends React.Component {
                 </div>
                 <div className="col-lg-3 col-md-6 text-center">
                   <div className="mt-5">
-                    <i className="fab fa-google fa-4x text-primary mb-4"></i>
-                    <p className="text-muted mb-0">Google Cloud: Pub/Sub</p>
-                  </div>
-                </div>
-                <div className="col-lg-3 col-md-6 text-center">
-                  <div className="mt-5">
                     <i className="fab fa-docker fa-4x text-primary mb-4"></i>
                     <p className="text-muted mb-0">Docker, Kubernetes</p>
                   </div>
                 </div>
                 <div className="col-lg-3 col-md-6 text-center">
                   <div className="mt-5">
-                    <i className="fa fa-infinity fa-4x text-primary mb-4"></i>
-                    <p className="text-muted mb-0">CI/CD: GitHub Actions, GitLab CI</p>
-                  </div>
-                </div>
-                <div className="col-lg-3 col-md-6 text-center">
-                  <div className="mt-5">
                     <i className="fab fa-vuejs fa-4x text-primary mb-4"></i>
                     <p className="text-muted mb-0">Vue.js</p>
-                  </div>
-                </div>
-                <div className="col-lg-3 col-md-6 text-center">
-                  <div className="mt-5">
-                    <i className="fab fa-react fa-4x text-primary mb-4"></i>
-                    <p className="text-muted mb-0">React</p>
                   </div>
                 </div>
                 <div className="col-lg-3 col-md-6 text-center">
@@ -437,18 +413,6 @@ export default class IndexPage extends React.Component {
                   <div className="mt-5">
                     <i className="fa fa-plug fa-4x text-primary mb-4"></i>
                     <p className="text-muted mb-0">Integrations: ZUS, GUS API, Stripe, PayU, Iterable, LaunchDarkly</p>
-                  </div>
-                </div>
-                <div className="col-lg-3 col-md-6 text-center">
-                  <div className="mt-5">
-                    <i className="fa fa-code fa-4x text-primary mb-4"></i>
-                    <p className="text-muted mb-0">Go</p>
-                  </div>
-                </div>
-                <div className="col-lg-3 col-md-6 text-center">
-                  <div className="mt-5">
-                    <i className="fab fa-java fa-4x text-primary mb-4"></i>
-                    <p className="text-muted mb-0">Java (Spring)</p>
                   </div>
                 </div>
               </div>
@@ -502,6 +466,38 @@ export default class IndexPage extends React.Component {
               <div className="row lang-row">
                 <div className="col-lg-2 col-md-6 text-center lang-col">
                   <div className="mt-6">
+                    <i className="fab fa-react fa-3x mb-3"></i>
+                    <p className="text-muted mb-0">React</p>
+                  </div>
+                </div>
+                <div className="col-lg-2 col-md-6 text-center lang-col">
+                  <div className="mt-6">
+                    <i className="fab fa-google fa-3x mb-3"></i>
+                    <p className="text-muted mb-0">Google Cloud: Pub/Sub</p>
+                  </div>
+                </div>
+                <div className="col-lg-2 col-md-6 text-center lang-col">
+                  <div className="mt-6">
+                    <i className="fa fa-infinity fa-3x mb-3"></i>
+                    <p className="text-muted mb-0">CI/CD: GitHub Actions, GitLab CI</p>
+                  </div>
+                </div>
+                <div className="col-lg-2 col-md-6 text-center lang-col">
+                  <div className="mt-6">
+                    <i className="fa fa-code fa-3x mb-3"></i>
+                    <p className="text-muted mb-0">Go</p>
+                  </div>
+                </div>
+                <div className="col-lg-2 col-md-6 text-center lang-col">
+                  <div className="mt-6">
+                    <i className="fab fa-java fa-3x mb-3"></i>
+                    <p className="text-muted mb-0">Java (Spring)</p>
+                  </div>
+                </div>
+              </div>
+              <div className="row lang-row">
+                <div className="col-lg-2 col-md-6 text-center lang-col">
+                  <div className="mt-6">
                     <i className="fab fa-github fa-3x mb-3"></i>
                     <p className="text-muted mb-0">GitHub, GitLab</p>
                   </div>
@@ -518,7 +514,6 @@ export default class IndexPage extends React.Component {
                     <p className="text-muted mb-0">Agile / Scrum, Jira</p>
                   </div>
                 </div>
-
                 <div className="col-lg-2 col-md-6 text-center lang-col">
                   <div className="mt-6">
                     <i className="fa fa-bug fa-3x mb-3"></i>
@@ -531,8 +526,6 @@ export default class IndexPage extends React.Component {
                     <p className="text-muted mb-0">Technical documentation, OpenAPI / Swagger</p>
                   </div>
                 </div>
-
-
               </div>
             </div>
           </section>
