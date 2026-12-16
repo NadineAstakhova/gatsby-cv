@@ -2,7 +2,7 @@ module.exports = {
   pathPrefix: `/gatsby-cv`,
   siteMetadata: {
     title: `CV`,
-    description: `Web-developer, PHP, Laravel, Symfony, MVC, HTML, CMS, Api `,
+    description: `Nadiia Astakhova, Senior Backend Developer (PHP, Laravel, Symfony). Microservices, DDD, integrations, Vue.js and React.`,
     author: `@gatsbyjs`,
   },
   plugins: [
